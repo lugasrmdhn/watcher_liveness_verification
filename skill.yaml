@@ -1,0 +1,23 @@
+name: watcher_liveness_verification
+title: Watcher Liveness and Live Verification
+description: Keep a scheduled watcher alive and verify a live change, date or deadline before announcing it, for any polling watch, mint window, availability check or dated claim.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 14 day window, no opening date, deadline, claim date or window date is announced from memory, every such date is quoted from a live source checked in the same session, and no announced date is later corrected, while watcher liveness and verify-before-announce behaviour for availability changes stays intact
+    window_days: 14
+  rationale: The Delphi opening date was stated from memory twice in one morning, first as Monday 23 Nov (message:assistant-msg-53a6a2eb-a60e-f02c-010f-c697f61c4131) and then as Tuesday 24 Nov (message:assistant-msg-861e5298-f39d-25f1-b322-a3ea4447cfb0), before a live DoraHacks check corrected it to Thursday 26 Nov 00:00 WIB (message:assistant-msg-d9be48ab-c1c1-b745-14ec-eaad00724f00). The existing watcher_liveness_verification skill covers verifying a positive availability change before announcing it, but it does not name a date or deadline stated in chat, so that rule never fired for the date claims. Extending that managed skill with a date verification section addresses the reusable mechanism, and dates recur in live work including the $CLAF claim on 24 Nov, the chess close on 25 Nov and the poem result on 29 Nov. The 115 terminal tool failures in chunk 2 are diffuse exec, edit, browser and artifact failures with no single missing instruction, the 26 cron handles show 0 failed runs, the 6 deterministic handoff-suppression candidates are loop cadence already rejected by prior audits, and the Think Tank guest-progress loss and WhatsApp card and takeover limits are single-instance channel lessons, so no proposal is made for them.
+  evidence_handles:
+  - message:assistant-msg-53a6a2eb-a60e-f02c-010f-c697f61c4131
+  - message:assistant-msg-861e5298-f39d-25f1-b322-a3ea4447cfb0
+  - message:assistant-msg-d9be48ab-c1c1-b745-14ec-eaad00724f00
+  - ~/workspace/custom-skills/watcher_liveness_verification/SKILL.md
+  - ~/workspace/custom-skills/watcher_liveness_verification/skill.yaml
+  needs_review: false
+  review_after: 2026-12-07T06:29:18.109407+00:00
+  reviewed_at: 2026-11-23T06:29:18.109407+00:00
+  run_id: sirun_94499a3cdb934d11b953fc9c07214cb9
