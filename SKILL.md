@@ -50,6 +50,12 @@
 
 - Correct a wrong date at once with the exact text you misread and the correct reading from the live source.
 
+## House adaptation — how lugas works
+
+- **The UNSOLVABLE watcher is stopped permanently (lugas, 15 Nov 2026; its cron was deleted).** This skill's liveness method must never be used to revive it — or BAGENT, ITIAverse, SparkPoint, make.fun/Flop or any other stopped project. A stopped watcher staying dead is correct behaviour, not a liveness failure.
+- A 429 or rate-limit response is a hard stop for that provider in the current task: do not retry around it through another endpoint or a faster cadence; report the restriction and what was verified before it hit.
+- Report briefly in casual Indonesian: watcher name, last successful poll (with time), next poll, and any gap — never claim a watcher is alive from the existence of its job alone.
+
 ## Available connectors
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
